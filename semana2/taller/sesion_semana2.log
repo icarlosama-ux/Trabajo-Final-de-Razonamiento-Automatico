@@ -1,0 +1,42 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261206004713
+Nombre de usuario: FERCHO\IVAN
+Usuario RunAs: FERCHO\IVAN
+Nombre de la configuración: 
+Máquina: FERCHO (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Id. de proceso: 13388
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+La transcripción ha comenzado. El archivo de salida es .\sesion_semana2.log
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Get-History | Select-Object -ExpandProperty CommandLine | Out-File -FilePath ".\comandos_semana2.ps1" -Encoding UTF8
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Start-Transcript -Path ".\sesion_semana2.log" -Append
+La transcripción ha comenzado. El archivo de salida es .\sesion_semana2.log
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Get-History | Select-Object -ExpandProperty CommandLine | Out-File -FilePath ".\comandos_semana2.ps1" -Encoding UTF8
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Get-ChildItem -Path . -Include "respuestas_config2.json","informe_c2.json","isabelle_win.cmd","sesion_semana2.log","comandos_semana2.ps1" -ErrorAction SilentlyContinue | Select-Object Name, Length, LastWriteTime
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Get-ChildItem -Path ".\registros" -ErrorAction SilentlyContinue | Select-Object Name, Length, LastWriteTime
+
+Name             Length LastWriteTime
+----             ------ -------------
+conceptual.jsonl   4240 6/12/2026 12:25:59 a. m.
+config2.jsonl    708001 5/12/2026 9:40:05 p. m.
+
+
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Stop-Transcript
+La transcripción se ha detenido. El archivo de salida es C:\Users\IVAN\repo_proyecto_final\semana2\taller\sesion_semana2.log
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Get-ChildItem -Filter "*semana2*" | Select-Object Name, Length, LastWriteTime
+
+Name                 Length LastWriteTime
+----                 ------ -------------
+comandos_semana2.ps1   2775 6/12/2026 12:47:27 a. m.
+sesion_semana2.log     1931 6/12/2026 12:55:03 a. m.
+
+

@@ -1,0 +1,115 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261206222507
+Nombre de usuario: FERCHO\IVAN
+Usuario RunAs: FERCHO\IVAN
+Nombre de la configuración: 
+Máquina: FERCHO (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Id. de proceso: 6800
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+La transcripción ha comenzado. El archivo de salida es .\evaluacion_c2.log
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> py ..\..\Recursos\evaluar.py ..\..\Recursos\benchmark_R1.json respuestas_config2.json --paralelo 4 --informe informe_c2.json
+ -  R1/ejercicio_1
+NO  R1/ejercicio_2
+NO  R1/ejercicio_3
+NO  R1/ejercicio_4
+NO  R1/ejercicio_5
+NO  R1/ejercicio_6
+cio_7
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Stop-Transcriptmm
+Stop-Transcriptmm : El término 'Stop-Transcriptmm' no se reconoce como nombre de un cmdlet, función, archivo de script 
+o programa ejecutable. Compruebe si escribió correctamente el nombre o, si incluyó una ruta de acceso, compruebe que 
+dicha ruta es correcta e inténtelo de nuevo.
+En línea: 1 Carácter: 1
++ Stop-Transcriptmm
++ ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop-Transcriptmm:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+Stop-Transcriptmm : El término 'Stop-Transcriptmm' no se reconoce como nombre de un cmdlet, función, archivo de script o programa
+ejecutable. Compruebe si escribió correctamente el nombre o, si incluyó una ruta de acceso, compruebe que dicha ruta es correcta e
+inténtelo de nuevo.
+En línea: 1 Carácter: 1
++ Stop-Transcriptmm
++ ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop-Transcriptmm:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Start-Transcript -Path ".\evaluacion_c2.log" -Append
+La transcripción ha comenzado. El archivo de salida es .\evaluacion_c2.log
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> py ..\..\Recursos\evaluar.py ..\..\Recursos\benchmark_R1.json respuestas_config2.json --paralelo 4 --informe informe_c2.json
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Start-Transcri
+pt -Path ".\evaluacion_c2.log" -Append
+La transcripción ha comenzado. El archivo de salida es .\evaluacion
+_c2.log
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> py ..\..\Recur
+sos\evaluar.py ..\..\Recursos\benchmark_R1.json respuestas_config2.
+json --paralelo 4 --informe informe_c2.json
+ -  R1/ejercicio_1
+NO  R1/ejercicio_2
+NO  R1/ejercicio_3
+NO  R1/
+ejercicio_4
+NO  R1/ejercicio_5
+NO  R1/ejercicio_6
+cio_7
+
+
+
+
+
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Stop-Transcrip
+tmm
+Stop-Transcriptmm : El término 'Stop-Transcriptmm' no se reconoce c
+omo nombre de un cmdlet, función, archivo de script o programa
+ejecutable. Compruebe si escribió correctamente el nombre o, si inc
+luyó una ruta de acceso, compruebe que dicha ruta es correcta e
+inténtelo de nuevo.
+En línea: 1 Carácter: 1
++ Stop-Transcriptmm
++ ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop-Transcriptmm:St
+ring) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller>
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Start-Transcri
+pt -Path ".\evaluacion_c2.log" -Append
+La transcripción ha comenzado. El archivo de salida es .\evaluacion
+_c2.log
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> py ..\..\Recur
+sos\evaluar.py ..\..\Recursos\benchmark_R1.json respuestas_config2.
+json --paralelo 4 --informe informe_c2.json
+ -  R1/ejercicio_1
+NO  R1/ejercicio_2
+NO  R1/ejercicio_3
+io_4
+PS C:\Users\IVAN\repo_proyecto_final\semana2\taller> Stop-Transcriptm
+Stop-Transcriptm : El término 'Stop-Transcriptm' no se reconoce como nombre de un cmdlet, función, archivo de script o 
+programa ejecutable. Compruebe si escribió correctamente el nombre o, si incluyó una ruta de acceso, compruebe que 
+dicha ruta es correcta e inténtelo de nuevo.
+En línea: 1 Carácter: 1
++ Stop-Transcriptm
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop-Transcriptm:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+Stop-Transcriptm : El término 'Stop-Transcriptm' no se reconoce
+como nombre de un cmdlet, función, archivo de script o programa
+ejecutable. Compruebe si escribió correctamente el nombre o, si
+incluyó una ruta de acceso, compruebe que dicha ruta es correcta
+e inténtelo de nuevo.
+En línea: 1 Carácter: 1
++ Stop-Transcriptm
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop-Transcriptm:S
+   tring) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+

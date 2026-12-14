@@ -1,0 +1,45 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20261206223648
+Nombre de usuario: FERCHO\IVAN
+Usuario RunAs: FERCHO\IVAN
+Nombre de la configuración: 
+Máquina: FERCHO (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Id. de proceso: 4308
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+La transcripción ha comenzado. El archivo de salida es .\speedrun_c1.log
+PS C:\Users\IVAN\repo_proyecto_final\semana1\taller> Get-ChildItem
+
+
+    Directorio: C:\Users\IVAN\repo_proyecto_final\semana1\taller
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----       5/12/2026  8:26 p. m.                registros
+d-----       5/12/2026  8:25 p. m.                __pycache__
+-a----       5/12/2026  7:07 p. m.           1265 config1.py
+-a----       5/12/2026  7:07 p. m.           1346 modelo.py
+-a----       5/12/2026  7:07 p. m.            267 paso1c.py
+-a----       5/12/2026  7:07 p. m.            862 prompt.py
+-a----       5/12/2026  8:26 p. m.            121 respuestas_confi
+                                                  g1.json
+-a----      6/12/2026  10:36 p. m.              0 speedrun_c1.log
+-a----      6/12/2026  10:34 p. m.              0 speedrun_semana1
+                                                  .log
+-a----       5/12/2026  7:07 p. m.            790 utilidades.py
+
+
+PS C:\Users\IVAN\repo_proyecto_final\semana1\taller> py ..\..\Recursos\evaluar.py ..\..\Recursos\benchmark_R1.json respuestas_config1.json --paralelo 4 --informe informe_c1.json
+
+PS C:\Users\IVAN\repo_proyecto_final\semana1\taller> py ..\..\Recursos\evaluar.py ..\..\Recursos\benchmark_R1.json respuestas_config1.json --paralelo 1 --informe informe_c1.json
+

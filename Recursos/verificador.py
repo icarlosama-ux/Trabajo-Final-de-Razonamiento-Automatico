@@ -72,8 +72,10 @@ class Resultado:
 def _getenv(variable: str) -> str:
     salida = subprocess.run([ISABELLE, "getenv", "-b", variable],
                             capture_output=True, text=True, check=True)
-    return salida.stdout.strip()
-
+    valor = salida.stdout.strip()
+    if valor.startswith("/cygdrive/") and len(valor) >= 12:
+        return f"{valor[10].upper()}:/{valor[12:].lstrip('/')}"
+    return valor
 
 @lru_cache(maxsize=1)
 def tabla_simbolos() -> dict[str, str]:
@@ -146,6 +148,13 @@ def _borrar_registros(sesion: str) -> None:
             pass
 
 
+def _a_ruta_isabelle(ruta: str) -> str:
+    normalizada = ruta.replace("\\", "/")
+    if len(normalizada) >= 3 and normalizada[1:3] == ":/":
+        return f"/cygdrive/{normalizada[0].lower()}/{normalizada[3:].lstrip('/')}"
+    return normalizada
+
+
 def verificar(teoria: str, tiempo_max: int = 120, convertir_simbolos: bool = True) -> Resultado:
     """Compila `teoria` con Isabelle y devuelve el veredicto.
 
@@ -172,8 +181,9 @@ def verificar(teoria: str, tiempo_max: int = 120, convertir_simbolos: bool = Tru
             f.write(f'session {sesion} = HOL +\n'
                     f'  options [timeout = {tiempo_max}]\n'
                     f'  theories\n    {nombre}\n')
+        dir_isabelle = _a_ruta_isabelle(directorio)
         try:
-            proceso = subprocess.run([ISABELLE, "build", "-d", directorio, sesion],
+            proceso = subprocess.run([ISABELLE, "build", "-d", dir_isabelle, sesion],
                                      capture_output=True, text=True,
                                      timeout=tiempo_max + 60)
         except subprocess.TimeoutExpired:
